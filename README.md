@@ -1,4 +1,4 @@
-# Superstore Data Analysis (SQL)
+# Superstore Data Analysis (PostgreSQL)
 
 This project analyzes the Sample Superstore dataset using PostgreSQL.
 
